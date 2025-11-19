@@ -1,0 +1,5 @@
+What is stack?,Array,List,Queue,Stack,4
+Which DS uses FIFO?,Stack,Queue,Tree,Graph,2
+What is tree traversal?,Sorting,Searching,Visiting all nodes,Insertion,3
+Which DS uses recursion?,Array,Stack,Queue,List,2
+Which is not linear DS?,Stack,Queue,Graph,List,3

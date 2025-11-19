@@ -1,0 +1,5 @@
+Python is ?,Compiled,Interpreted,Both,None,2
+Which keyword defines function?,def,function,lambda,define,1
+Which DS is immutable?,List,Set,Tuple,Dict,3
+What is output of 2**3?,5,6,8,9,3
+Which symbol for comment?,//,/*,#,!,3

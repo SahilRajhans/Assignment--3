@@ -1,0 +1,2 @@
+SAHIL,Sahil@123,sahil ji,Sahil@gmail.com,AIML,3,6200295257,user
+Rahul,rahul@123,Rahul raj,rahul@gmail.com,CSE,2,5678930572,admin

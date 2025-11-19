@@ -1,0 +1,10 @@
+Username: SAHIL
+Name: sahil ji
+Email: Sahil@gmail.com
+Branch: AIML
+Year: 3
+Contact: 6200295257
+Role: user
+
+Quiz History:
+Quiz: DSA | Score: 3/5 | Date: 2025-11-03 00:57:25

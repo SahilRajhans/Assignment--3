@@ -1,0 +1,5 @@
+Which is a DBMS?,Python,MySQL,HTML,CSS,2
+What is SQL?,Programming Language,Query Language,Markup Language,Scripting Language,2
+Which key uniquely identifies a record?,Primary Key,Foreign Key,Candidate Key,Super Key,1
+What ensures no redundancy?,Normalization,Denormalization,Indexing,Trigger,1
+Which command fetches data?,UPDATE,SELECT,DELETE,INSERT,2

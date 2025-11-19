@@ -1,0 +1,9 @@
+Username: Rahul
+Name: Rahul raj
+Email: rahul@gmail.com
+Branch: CSE
+Year: 2
+Contact: 5678930572
+Role: admin
+
+Quiz History:
